@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arroyo de los Pozos · Trabajo Final</title>
+<style>
+  :root { --fondo:#f4f1e8; --azul:#15364a; --verde:#177e89; --naranja:#c9783e; --gris:#5d6a70; --tarjeta:#ffffff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fondo); color:var(--azul); font-family:Arial, Helvetica, sans-serif; }
+  .barra { height:8px; background:var(--verde); }
+  main { max-width:760px; margin:0 auto; padding:28px 18px 40px; }
+  .sup { color:var(--verde); font-weight:bold; font-size:13px; letter-spacing:.06em; margin:0 0 10px; }
+  h1 { font-size:30px; margin:0 0 6px; line-height:1.15; }
+  .sub { color:var(--naranja); font-weight:bold; font-size:19px; margin:0 0 14px; }
+  .autoras { color:var(--gris); font-size:15px; margin:0 0 26px; line-height:1.5; }
+  a.tarjeta { display:flex; gap:16px; align-items:center; text-decoration:none; color:inherit; background:var(--tarjeta);
+              border:2px solid #dcd6c6; border-left:8px solid var(--verde); border-radius:14px; padding:18px; margin-bottom:14px; }
+  a.tarjeta:hover, a.tarjeta:focus { border-color:var(--verde); }
+  a.tarjeta.carta { border-left-color:var(--naranja); }
+  a.tarjeta.informe { border-left-color:var(--azul); }
+  .icono { flex:0 0 52px; height:52px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+           color:#fff; font-size:24px; background:var(--verde); }
+  .carta .icono { background:var(--naranja); } .informe .icono { background:var(--azul); }
+  .tit { font-weight:bold; font-size:19px; margin:0 0 4px; }
+  .txt { color:var(--gris); font-size:14px; margin:0; line-height:1.4; }
+  .pie { color:var(--gris); font-size:12px; margin-top:26px; line-height:1.5; }
+</style>
+</head>
+<body>
+<div class="barra"></div>
+<main>
+  <p class="sup">UNIVERSIDAD JUAN AGUSTÍN MAZA · CARTOGRAFÍA APLICADA · TRABAJO FINAL</p>
+  <h1>Arroyo de los Pozos</h1>
+  <p class="sub">El cruce con la Ruta Nacional 40</p>
+  <p class="autoras">Romina Amaya · Lucía Pelegrina<br>Profesores: Ing. Agrim. Erica Escudero e Ing. Agrim. Lautaro Martínez</p>
+
+  <a class="tarjeta" href="atlas.html">
+    <span class="icono" aria-hidden="true">🗺</span>
+    <span><p class="tit">Atlas interactivo</p><p class="txt">Mapa por capítulos, imágenes antes y después, intervenciones y simulación de crecida.</p></span>
+  </a>
+  <a class="tarjeta carta" href="carta_A0.pdf">
+    <span class="icono" aria-hidden="true">▦</span>
+    <span><p class="tit">Carta A0</p><p class="txt">Carta IGN 3369-22-3-3 a escala 1:25.000, con ampliación del cruce a 1:5.000 (PDF, 21 MB).</p></span>
+  </a>
+  <a class="tarjeta informe" href="informe.pdf">
+    <span class="icono" aria-hidden="true">📄</span>
+    <span><p class="tit">Informe</p><p class="txt">Informe completo del trabajo (PDF).</p></span>
+  </a>
+
+  <p class="pie">Facultad de Ingeniería y Enología · Diciembre de 2026</p>
+</main>
+</body>
+</html>
